@@ -94,7 +94,7 @@ bash-scripts/
 ## 📫 Connect
 
 * 📧 [aayush2036@gmail.com](mailto:aayush2036@gmail.com)
-* 💼 LinkedIn: Add your LinkedIn URL
+* 💼 LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/in/aayush-tomar-b7b502303/)
 * 🔗 GitHub: github.com/singh2034
 
 ---

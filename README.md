@@ -1,20 +1,47 @@
-<div align="center">
-<h1>Hello 👋</h1>
-<p>I build things with Linux and Rust.</p>
-</div>
+┌──────────────────────────────────────────┐
+│              Aayush S. Tomar             │
+│  IT Operations • Linux • DevOps • SRE   │
+│                                          │
+│ "Keeping systems running while learning │
+│  how to build better ones."              │
+└──────────────────────────────────────────┘
 
-<img src="banner.png" width="800">
+About Me
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-<table>
-<tr>
-<td>Linux</td>
-<td>Docker</td>
-</tr>
-</table>
+💼 2+ Years in IT Operations
+🐧 Linux Administrator
+☁️ AWS & Infrastructure
+🔧 Automation Enthusiast
+📈 Transitioning toward DevOps/SRE
 
-<details>
-<summary>Click to expand</summary>
+Experience Snapshot
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Hidden content goes here.
+Vinove ───────────── IT Support Engineer
+SingleInterface ─── IT Operations Executive
+Growthkul ───────── System Administrator
 
-</details>
+Current Focus
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• RHCSA / RHCE
+• Terraform
+• Docker
+• Jenkins
+• Kubernetes
+• SRE Practices
+
+GitHub Labs
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🧪 Linux Labs
+⚙️ Automation Scripts
+🐳 Docker Experiments
+🏗️ Terraform Projects
+📊 Monitoring Setups
+
+Connect
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+LinkedIn • Email • GitHub

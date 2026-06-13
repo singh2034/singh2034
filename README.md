@@ -1,16 +1,20 @@
-## Hi there 👋
+<div align="center">
+<h1>Hello 👋</h1>
+<p>I build things with Linux and Rust.</p>
+</div>
 
-<!--
-**singh2034/singh2034** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="banner.png" width="800">
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td>Linux</td>
+<td>Docker</td>
+</tr>
+</table>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<details>
+<summary>Click to expand</summary>
+
+Hidden content goes here.
+
+</details>
